@@ -1,0 +1,62 @@
+# -----------------------------
+# Vivado / FPGA build outputs
+# -----------------------------
+# Project generated dirs
+**/.Xil/
+**/.cache/
+**/.hw/
+**/.ip_user_files/
+**/.runs/
+**/.sim/
+**/.gen/
+**/.srcs/**/sim_1/
+**/.srcs/**/constrs_1/**/.cache/
+**/.srcs/**/imports/
+**/.srcs/**/utils_1/
+
+# Vivado logs / journals / temp
+**/*.jou
+**/*.log
+**/*_webtalk.*
+**/*.str
+**/*.tmp
+**/*.wcfg
+
+# Generated reports / checkpoints / bitstreams
+**/*.rpt
+**/*.dcp
+**/*.ltx
+**/*.bit
+**/*.bin
+**/*.mcs
+**/*.elf
+**/*.map
+**/*.pb
+**/*.vds
+**/*.vdi
+
+# Simulation outputs
+**/*.wdb
+**/*.vcd
+**/*.fst
+**/*.xsim/
+**/*.sim/
+**/xsim.dir/
+
+# HLS (if any)
+**/solution*/
+**/*.csim
+**/*.cosim
+
+# -----------------------------
+# Windows / IDE noise
+# -----------------------------
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IntelliJ / VSCode (optional)
+.idea/
+*.iml
+.vscode/
+

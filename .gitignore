@@ -55,8 +55,5 @@ Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 
-# IntelliJ / VSCode (optional)
-.idea/
-*.iml
-.vscode/
+
 

@@ -71,14 +71,7 @@ Look inside:
 
 - `proiectMIPSpipeline/proiectMIPS/IFetch/IFetch.srcs/sources_1/new/IFetch.vhd`
 
-You’ll find the ROM initialized with encoded instructions (comments show the decoded assembly, e.g. `LW`, `SW`, `ANDI`, `J`, and inserted `NOOP`s).
-
-> Note: I located the test program using GitHub code search; results are limited, so if you don’t find the exact sequence for the “move N elements” task in this file, search the repo for `ROM(` or for hex like `X"8C"` / `X"AC"`.
-
-To search in GitHub UI, use code search queries like:
-- `repo:mateivarvara100-cloud/MIPSpipeline ROM(`
-- `repo:mateivarvara100-cloud/MIPSpipeline IFetch.vhd`
-- `repo:mateivarvara100-cloud/MIPSpipeline X"8C` (LW) and `X"AC` (SW)
+You’ll find the ROM initialized with encoded instructions (comments show the decoded assembly, e.g. `LW`, `SW`, `ANDI`, `J`, and inserted `NOOP`s)
 
 ---
 

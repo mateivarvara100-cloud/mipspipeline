@@ -76,7 +76,7 @@ You’ll find the ROM initialized with encoded instructions (comments show the d
 ---
 
 ## How to open / run (Vivado)
-1. Open Vivado (the project appears to have been created with Vivado 2025.x).
+1. Open Vivado.
 2. Open the project:
    - `proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.xpr`  
    (or the relevant `.xpr` for your top module)

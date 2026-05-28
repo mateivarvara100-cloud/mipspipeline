@@ -1,0 +1,371 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Wed May 13 04:16:35 2026
+# Process ID         : 24116
+# Current directory  : C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.runs/synth_1
+# Command line       : vivado.exe -log test_env.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source test_env.tcl
+# Log file           : C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.runs/synth_1/test_env.vds
+# Journal file       : C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-USP59SG
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16891 MB
+# Swap memory        : 12884 MB
+# Total Virtual      : 29776 MB
+# Available Virtual  : 10141 MB
+#-----------------------------------------------------------
+source test_env.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:10 . Memory (MB): peak = 491.930 ; gain = 210.832
+Command: read_checkpoint -auto_incremental -incremental C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/utils_1/imports/synth_1/test_env.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/utils_1/imports/synth_1/test_env.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top test_env -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 35060
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1194.332 ; gain = 495.484
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'test_env' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:15]
+INFO: [Synth 8-3491] module 'MPG' declared at 'C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/MPG.vhd:14' bound to instance 'mpg1' of component 'MPG' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:206]
+INFO: [Synth 8-638] synthesizing module 'MPG' [C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/MPG.vhd:20]
+INFO: [Synth 8-256] done synthesizing module 'MPG' (0#1) [C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/MPG.vhd:20]
+INFO: [Synth 8-3491] module 'IFetch' declared at 'C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/IFetch/IFetch.srcs/sources_1/new/IFetch.vhd:5' bound to instance 'if1' of component 'IFetch' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:210]
+INFO: [Synth 8-638] synthesizing module 'IFetch' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/IFetch/IFetch.srcs/sources_1/new/IFetch.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'IFetch' (0#1) [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/IFetch/IFetch.srcs/sources_1/new/IFetch.vhd:19]
+INFO: [Synth 8-3491] module 'ID' declared at 'C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/ID/ID.srcs/sources_1/new/ID.vhd:5' bound to instance 'id1' of component 'ID' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:224]
+INFO: [Synth 8-638] synthesizing module 'ID' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/ID/ID.srcs/sources_1/new/ID.vhd:24]
+INFO: [Synth 8-256] done synthesizing module 'ID' (0#1) [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/ID/ID.srcs/sources_1/new/ID.vhd:24]
+INFO: [Synth 8-3491] module 'UC' declared at 'C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/UC/UC.srcs/sources_1/new/UC.vhd:4' bound to instance 'uc1' of component 'UC' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:243]
+INFO: [Synth 8-638] synthesizing module 'UC' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/UC/UC.srcs/sources_1/new/UC.vhd:20]
+INFO: [Synth 8-256] done synthesizing module 'UC' (0#1) [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/UC/UC.srcs/sources_1/new/UC.vhd:20]
+INFO: [Synth 8-3491] module 'EX' declared at 'C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/EX/EX.srcs/sources_1/new/EX.vhd:6' bound to instance 'ex1' of component 'EX' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:259]
+INFO: [Synth 8-638] synthesizing module 'EX' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/EX/EX.srcs/sources_1/new/EX.vhd:26]
+INFO: [Synth 8-226] default block is never used [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/EX/EX.srcs/sources_1/new/EX.vhd:60]
+INFO: [Synth 8-226] default block is never used [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/EX/EX.srcs/sources_1/new/EX.vhd:91]
+INFO: [Synth 8-256] done synthesizing module 'EX' (0#1) [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/EX/EX.srcs/sources_1/new/EX.vhd:26]
+INFO: [Synth 8-3491] module 'MEM' declared at 'C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/MEM/MEM.srcs/sources_1/new/MEM.vhd:5' bound to instance 'mem1' of component 'MEM' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:279]
+INFO: [Synth 8-638] synthesizing module 'MEM' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/MEM/MEM.srcs/sources_1/new/MEM.vhd:17]
+INFO: [Synth 8-256] done synthesizing module 'MEM' (0#1) [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/MEM/MEM.srcs/sources_1/new/MEM.vhd:17]
+INFO: [Synth 8-3491] module 'SSD' declared at 'C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/SSD.vhd:14' bound to instance 'ssd1' of component 'SSD' [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:433]
+INFO: [Synth 8-638] synthesizing module 'SSD' [C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/SSD.vhd:21]
+INFO: [Synth 8-226] default block is never used [C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/SSD.vhd:40]
+INFO: [Synth 8-226] default block is never used [C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/SSD.vhd:55]
+INFO: [Synth 8-226] default block is never used [C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/SSD.vhd:68]
+INFO: [Synth 8-256] done synthesizing module 'SSD' (0#1) [C:/Users/Matei/Desktop/AC_Laborator/SSD si MPG/SSD si MPG/SSD.vhd:21]
+INFO: [Synth 8-256] done synthesizing module 'test_env' (0#1) [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:15]
+WARNING: [Synth 8-6014] Unused sequential element instr_id_ex_reg was removed.  [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/sources_1/new/test_env.vhd:326]
+WARNING: [Synth 8-3917] design test_env has port led[15] driven by constant 0
+WARNING: [Synth 8-3917] design test_env has port led[14] driven by constant 0
+WARNING: [Synth 8-3917] design test_env has port led[13] driven by constant 0
+WARNING: [Synth 8-3917] design test_env has port led[12] driven by constant 0
+WARNING: [Synth 8-3917] design test_env has port led[11] driven by constant 0
+WARNING: [Synth 8-7129] Port Instr[31] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[30] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[29] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[28] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[27] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[26] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btn[4] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btn[3] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btn[2] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[15] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[14] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[13] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[12] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[11] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[10] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[9] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[8] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[4] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[3] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[2] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[1] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[0] in module test_env is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1303.086 ; gain = 604.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1303.086 ; gain = 604.238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1303.086 ; gain = 604.238
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 1303.086 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/constrs_1/new/cons.xdc]
+Finished Parsing XDC File [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/constrs_1/new/cons.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.srcs/constrs_1/new/cons.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/test_env_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/test_env_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1375.992 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1375.992 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1375.992 ; gain = 677.145
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1375.992 ; gain = 677.145
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1375.992 ; gain = 677.145
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1375.992 ; gain = 677.145
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 3     
+	   3 Input   32 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 12    
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 5     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 18    
++---RAMs : 
+	               2K Bit	(64 X 32 bit)          RAMs := 1     
+	             1024 Bit	(32 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 5     
+	  65 Input   32 Bit        Muxes := 1     
+	   8 Input    8 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   9 Input    2 Bit        Muxes := 1     
+	   9 Input    1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3917] design test_env has port led[15] driven by constant 0
+WARNING: [Synth 8-3917] design test_env has port led[14] driven by constant 0
+WARNING: [Synth 8-3917] design test_env has port led[13] driven by constant 0
+WARNING: [Synth 8-3917] design test_env has port led[12] driven by constant 0
+WARNING: [Synth 8-3917] design test_env has port led[11] driven by constant 0
+WARNING: [Synth 8-7129] Port Instr[31] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[30] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[29] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[28] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[27] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Instr[26] in module ID is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btn[4] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btn[3] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btn[2] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[15] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[14] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[13] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[12] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[11] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[10] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[9] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[8] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[4] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[3] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[2] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[1] in module test_env is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sw[0] in module test_env is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 1427.730 ; gain = 728.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+--------------+-----------+----------------------+----------------+
+|Module Name | RTL Object   | Inference | Size (Depth x Width) | Primitives     | 
++------------+--------------+-----------+----------------------+----------------+
+|test_env    | id1/RF_reg   | Implied   | 32 x 32              | RAM32M x 12    | 
+|test_env    | mem1/RAM_reg | Implied   | 64 x 32              | RAM64X1S x 32  | 
++------------+--------------+-----------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1512.152 ; gain = 813.305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1663.227 ; gain = 964.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+--------------+-----------+----------------------+----------------+
+|Module Name | RTL Object   | Inference | Size (Depth x Width) | Primitives     | 
++------------+--------------+-----------+----------------------+----------------+
+|test_env    | id1/RF_reg   | Implied   | 32 x 32              | RAM32M x 12    | 
+|test_env    | mem1/RAM_reg | Implied   | 64 x 32              | RAM64X1S x 32  | 
++------------+--------------+-----------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:36 ; elapsed = 00:00:39 . Memory (MB): peak = 1663.227 ; gain = 964.379
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 1813.621 ; gain = 1114.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 1813.621 ; gain = 1114.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 1813.621 ; gain = 1114.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 1813.621 ; gain = 1114.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 1813.621 ; gain = 1114.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 1813.621 ; gain = 1114.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    46|
+|3     |LUT1     |     7|
+|4     |LUT2     |    32|
+|5     |LUT3     |   115|
+|6     |LUT4     |    74|
+|7     |LUT5     |   128|
+|8     |LUT6     |   280|
+|9     |MUXF7    |    37|
+|10    |RAM32M   |    10|
+|11    |RAM32X1D |     4|
+|12    |RAM64X1S |    32|
+|13    |FDCE     |   383|
+|14    |FDRE     |    38|
+|15    |IBUF     |     6|
+|16    |OBUF     |    31|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:39 ; elapsed = 00:00:42 . Memory (MB): peak = 1813.621 ; gain = 1114.773
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 28 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:00:40 . Memory (MB): peak = 1813.621 ; gain = 1041.867
+Synthesis Optimization Complete : Time (s): cpu = 00:00:39 ; elapsed = 00:00:43 . Memory (MB): peak = 1813.621 ; gain = 1114.773
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1822.789 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 129 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 14 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1826.453 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 46 instances were transformed.
+  RAM32M => RAM32M (inverted pins: WCLK) (RAMD32(x6), RAMS32(x2)): 10 instances
+  RAM32X1D => RAM32X1D (inverted pins: WCLK) (RAMD32(x2)): 4 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 32 instances
+
+Synth Design complete | Checksum: db5d80c8
+INFO: [Common 17-83] Releasing license: Synthesis
+49 Infos, 56 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:43 ; elapsed = 00:00:48 . Memory (MB): peak = 1826.453 ; gain = 1328.508
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1826.453 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.runs/synth_1/test_env.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file test_env_utilization_synth.rpt -pb test_env_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed May 13 04:17:35 2026...

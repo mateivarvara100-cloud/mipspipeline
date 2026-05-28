@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon May 18 18:40:08 2026
+# Process ID         : 6824
+# Current directory  : C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent11836 C:\Users\Matei\Desktop\AC_Laborator\MIPSpipelinefull\proiectMIPSpipeline\proiectMIPS\testID_UC\testID_UC.xpr
+# Log file           : C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/vivado.log
+# Journal file       : C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC\vivado.jou
+# Running On         : DESKTOP-USP59SG
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16891 MB
+# Swap memory        : 12884 MB
+# Total Virtual      : 29776 MB
+# Available Virtual  : 15695 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Matei/Desktop/AC_Laborator/MIPSpipelinefull/proiectMIPSpipeline/proiectMIPS/testID_UC/testID_UC.xpr
+update_compile_order -fileset sources_1

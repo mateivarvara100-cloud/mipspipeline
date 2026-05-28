@@ -2,7 +2,7 @@
 
 VHDL implementation of a **MIPS32 pipelined datapath** (Vivado project) together with documentation (control signals, registers, pipeline diagram) and a test program.
 
-The test requirement (from the assignment) is:
+The test requirement is:
 
 > **Move a sequence of N elements from address A (A ≥ 16) to address A − 8.**  
 > Values **A** and **N** are read from memory at addresses **0** and **4**.  
